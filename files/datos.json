@@ -1,0 +1,60 @@
+{
+  "origen": "Datos de prueba que imitan SIGA y Siniestros 2025.xlsx. Las 22 filas salen de la Fig. A.1 del informe G07; las pólizas y primas son inventadas solo para probar.",
+  "periodos": [
+    {"id": "2025-S1", "nombre": "2025 · 1.er semestre", "desde": "2025-01-01", "hasta": "2025-06-30"},
+    {"id": "2025-T3", "nombre": "2025 · 3.er trimestre", "desde": "2025-07-01", "hasta": "2025-09-30"},
+    {"id": "2025", "nombre": "2025 completo", "desde": "2025-01-01", "hasta": "2025-12-31"}
+  ],
+  "conjuntos": {
+    "real": {
+      "nombre": "Planilla de 22 filas (Siniestros 2025.xlsx)",
+      "campos": ["fila", "nro", "fecha", "poliza", "liquidador", "estado", "monto", "obs"],
+      "polizas": [
+        ["AU-114203", "Automotores", "2025-01-01", "2025-12-31", 100000],
+        ["AU-098771", "Automotores", "2025-01-01", "2025-12-31", 120000],
+        ["AU-120044", "Automotores", "2025-01-01", "2025-12-31", 90000],
+        ["HO-500101", "Hogar", "2025-01-01", "2025-12-31", 40000],
+        ["HO-500102", "Hogar", "2025-01-01", "2025-12-31", 45000],
+        ["AP-700301", "Accidentes personales", "2025-01-01", "2025-12-31", 20000]
+      ],
+      "siniestros": [
+        [5, 1001, "04/03/2025", "AU-114203", "Karina", "cerrado", 480000, ""],
+        [6, 1002, "12/3/25", "AU-098771", "Karina", "pagado", 9200000, "se pago x transferencia"],
+        [7, 1003, "18/03/2025", "AU-120044", "Marcelo", "ok", 315000, ""],
+        [8, 1004, "02/04/2025", "AU-133910", "Karina", "en trámite", 1250000, "faltan fotos"],
+        [9, 1005, "7/4/2025", "AU-104556", "Diego", "pericia", 720000, ""],
+        [10, 1006, "15/04/2025", "AU-141200", "Marcelo", "cerrado", 95000, ""],
+        [11, 1007, "22/04/2025", "AU-119887", "", "abierto", null, "llamo el asegurado 2 veces"],
+        [12, 1008, "06/05/2025", "AU-152003", "Karina", "con perito", 3400000, ""],
+        [13, 1009, "14/5/25", "AU-127741", "Diego", "en tramite", 610000, ""],
+        [14, 1010, "20/05/2025", "AU-160118", "Marcelo", "ok", 280000, "revisar denuncia policial"],
+        [15, 1011, "03/06/2025", "AU-138902", "Karina", "esperando perito", 1100000, ""],
+        [16, 1012, "11/06/2025", "AU-145677", "Diego", null, 890000, "no se sabe en que quedo"],
+        [17, 1013, "23/6/2025", "AU-171200", "Marcelo", "pagado ", 78000, ""],
+        [18, 1014, "01/07/2025", "AU-155320", "Karina", "en trámite", "1.450.000", "monto a confirmar"],
+        [19, 1015, "09/07/2025", "AU-166044", "Diego", "pericia", 7800000, ""],
+        [20, 1016, "17/07/2025", "AU-149881", "", "abierto", null, ""],
+        [21, 1017, "28/7/25", "AU-178903", "Marcelo", "Cerrado", 940000, ""],
+        [22, 1018, "05/08/2025", "AU-158226", "Karina", "ok", 520000, "el asegurado no acepto el monto"],
+        [23, 1019, "12/08/2025", "AU-183440", "Diego", "pagado", 112000, ""],
+        [24, 1010, "19/08/2025", "AU-160118", "Marcelo", "en tramite", 280000, "OJO puede estar duplicado con el 1010"],
+        [25, 1021, "02/09/2025", "AU-190077", "Karina", "con perito", 1650000, ""],
+        [26, 1022, "10/09/2025", "AU-167551", "Diego", "abierto", 11200000, "escalar al gerente??"]
+      ]
+    },
+    "ca04": {
+      "nombre": "Escenario CA-04 (2 pagados por $100.000, primas por $1.000.000)",
+      "campos": ["fila", "nro", "fecha", "poliza", "liquidador", "estado", "monto", "obs"],
+      "polizas": [
+        ["AU-000001", "Automotores", "2025-01-01", "2025-12-31", 250000],
+        ["AU-000002", "Automotores", "2025-01-01", "2025-12-31", 250000],
+        ["HO-000003", "Hogar", "2025-01-01", "2025-12-31", 250000],
+        ["AP-000004", "Accidentes personales", "2025-01-01", "2025-12-31", 250000]
+      ],
+      "siniestros": [
+        [1, 1, "10/02/2025", "AU-000001", "Karina", "pagado", 60000, ""],
+        [2, 2, "11/02/2025", "AU-000002", "Diego", "pagado", 40000, ""]
+      ]
+    }
+  }
+}
